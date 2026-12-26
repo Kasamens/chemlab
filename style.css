@@ -64,6 +64,11 @@ dialog h2{font:400 36px/1.05 "Patrick Hand",cursive;margin-bottom:4px}dialog p{m
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px;margin-top:14px}
 .card{display:flex;gap:12px;align-items:center;text-align:left;padding:10px;border-radius:14px;background:#e0d0a8;min-height:76px;width:100%;line-height:1.25}.card b{flex:none;width:46px;height:52px;border-radius:8px;display:grid;place-content:center;color:#fff;font-size:21px;background:#b7a476}
 .card strong{display:block;font-size:17px}.card span{font-size:15px}button.card:hover{background:#d6c394}.card.off{background:none;box-shadow:inset 0 0 0 2px #cdbb8e}
+/* the strip that says or asks something, and the two pages that go with it (log.js) */
+#ask{position:absolute;z-index:2;left:10px;top:10px;max-width:calc(100% - 340px);display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:4px 4px 4px 14px;border-radius:12px;background:#0b2325ee;font-size:15px;line-height:1.25;animation:fadein .5s}.zoomed #ask{display:none}@keyframes fadein{from{opacity:0}}
+#ask span[role]{display:flex;gap:6px}#ask button{padding:0 12px;border-radius:10px;background:var(--deep);font-weight:700}#ask .x{min-width:44px;margin-left:auto;padding:0;background:none;font-size:20px}
+.foot,.foot span[role]{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.foot{margin:14px 0!important}.foot button{padding:0 16px;border-radius:14px;background:#e0d0a8;font-weight:700}.foot button:hover{background:#d6c394}.foot [aria-pressed=true]{background:var(--type)!important;color:var(--paper)}.foot .go2{background:var(--brass);color:#2a1a04}.foot button:disabled{opacity:.45;cursor:default}
+#pages p+p{margin-top:10px}#pages label{display:block;font-weight:700;margin-bottom:6px}textarea{display:block;width:100%;max-width:62ch;padding:10px 12px;border:0;border-radius:12px;box-shadow:inset 0 0 0 2px #cdbb8e;background:#f8f0da;color:var(--type);font:inherit;resize:vertical;-webkit-user-select:text;user-select:text}.fine{font-size:14px;line-height:1.35}
 #flash{position:fixed;inset:0;z-index:9;background:#071a1b}#flash iframe{border:0;width:100%;height:100%}#leave{position:absolute;left:12px;top:12px;padding:0 16px;border-radius:12px;background:var(--brass);color:#2a1a04;font-weight:700}
 @media(min-width:900px){#panel{grid-template-columns:minmax(300px,1fr) auto minmax(180px,1fr);grid-template-rows:minmax(0,1fr);height:200px;gap:20px;padding:10px 24px}#talk{text-align:left}#shelf{max-width:min(600px,50vw);flex-wrap:wrap;justify-content:center;max-height:180px;overflow:hidden auto}#shelf button{height:84px}#acts{justify-content:flex-end;grid-column:3;justify-self:end}#talk{justify-self:start}#shelf{grid-column:2;grid-row:1}#time{grid-column:2;grid-row:1}:root{--below:170px}.zoomed #panel{height:var(--below);grid-template-columns:minmax(300px,1fr) minmax(380px,1.2fr) minmax(180px,1fr)}#time{width:100%}}
 @media(max-width:520px){:root{--big:1.25}.pt>:not(.pop){aspect-ratio:.6}.pop.right{width:200px}}
@@ -75,8 +80,9 @@ dialog h2{font:400 36px/1.05 "Patrick Hand",cursive;margin-bottom:4px}dialog p{m
 #shelf button{width:64px;height:66px;padding:4px 2px 5px;border-radius:12px;font-size:12px;line-height:1;box-shadow:none}#shelf img{height:36px;width:48px}
 #acts{position:absolute;left:0;right:0;bottom:calc(100% + 10px);pointer-events:none}#acts button{pointer-events:auto;padding:0 16px}#acts button:not(.hotb){background:#0b2325e0}
 .zoomed #panel{padding-top:12px}.zoomed #talk{height:79px}.zoomed #time{gap:0}.diving #panel{transform:none}
-.zoomed #acts{position:fixed;left:auto;right:10px;top:10px;bottom:auto}#hint{font-size:15px}}
-@media(max-height:500px){:root{--below:104px}
+.zoomed #acts{position:fixed;left:auto;right:10px;top:10px;bottom:auto}#hint{font-size:15px}
+#ask{top:62px;right:10px;max-width:none}}
+@media(max-height:500px){:root{--below:104px}#ask{top:86px;right:auto;max-width:calc(100% - 20px);flex-wrap:nowrap}
 #panel{position:absolute;left:0;right:0;bottom:0;flex-direction:row;justify-content:space-between;align-items:center;background:linear-gradient(#0b232500,#0b2325d9 60%);pointer-events:none;padding-top:20px}#shelf,#time{pointer-events:auto}#shelf{flex-wrap:nowrap;justify-content:flex-start;max-width:none;overflow:auto hidden}
 #acts{position:static;flex:none;flex-wrap:nowrap;margin-left:auto}
 #talk{position:fixed;left:10px;top:10px;width:auto;height:auto;max-width:min(400px,calc(100% - 330px));padding:7px 13px 8px;border-radius:12px;background:#0b2325d9;text-align:left}h1{font-size:17px}#talk p{font-size:14px}
