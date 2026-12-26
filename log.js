@@ -2,7 +2,7 @@
    Nothing about the player: no name, no address, nothing that would recognise them the next time. The page "What is counted" explains it and has the off switch.
    Only the public website sends anything. The other end is src/chemlab.js in the schreinwacht-net repository (page: /stats/chemlab). It takes any id that is a short lower case word, so new things need no change there. */
 const Log = (() => {
-  const VER = '20261226', live = location.hostname === 'kasamens.github.io' && !navigator.webdriver, server = self.CHEMLAB_SERVER ?? (live ? 'https://schreinwacht-net.kam247.workers.dev/chemlab' : ''), WORDS = 500, ASK = 5, PAUSE = 60000;
+  const VER = '20261226b', live = location.hostname === 'kasamens.github.io' && !navigator.webdriver, server = self.CHEMLAB_SERVER ?? (live ? 'https://schreinwacht-net.kam247.workers.dev/chemlab' : ''), WORDS = 500, ASK = 5, PAUSE = 60000;
   const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch {} return null; }, newId = () => [...crypto.getRandomValues(new Uint8Array(16))].map(b => (b % 36).toString(36)).join('');
   const isOn = () => { const own = keep('chemlab-log'); return own ? own === 'on' : !navigator.globalPrivacyControl; };
   let v = null, sent = '', where = () => 'room', count = () => 0, last = 0, draw = null, touch = matchMedia('(pointer:coarse)').matches ? 1 : 0;
