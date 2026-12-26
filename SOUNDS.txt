@@ -1,0 +1,10 @@
+Every sound is an existing recording from OpenGameArt.org, released under CC0 (free for any use, no credit required). Trimmed and levelled only.
+pour, bubbles, fizz, drop   Water, bubble and splash recordings     opengameart.org/content/40-cc0-water-splash-slime-sfx
+slow                        Bubbles                                 opengameart.org/content/bubble-sound-effects
+open, close                 Doors, qubodup                          opengameart.org/content/door-open-door-close-set
+cork, powder, shells, shake, put, knock   Bottles, grain, nuts, vials, wood, Vehicle   opengameart.org/content/fantasy-accessory-sfx-library
+crickets                    Crickets at night                       opengameart.org/content/crickets-ambient-noise-loopable
+metal, ring                 Metal dings, StarNinjas                 opengameart.org/content/4-metal-dingsrings
+glass                       Glass, rubberduck                       opengameart.org/content/100-cc0-sfx-2
+whoosh                      Air whoosh, pyranostudios               opengameart.org/content/air-whoosh
+snap                        Tesla generator sparks, BMacZero        opengameart.org/content/electricity-sound-effects-0

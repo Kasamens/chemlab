@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Magnesium and oxygen</title>
+<meta name="claude:search" content="A small chemistry game about one reaction: put magnesium and oxygen together in a glass jar, find out that nothing happens, then hold a spark to it and watch it burn white. Then dive into the flame and see the atoms change partners, with a slider to run the reaction back and forth and a view you can turn. A dark laboratory with bottles, brass and wood. Also: combining elements, atom zoom, burning magnesium.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="game">
+  <div id="scene" aria-hidden="true"><div id="set"><img id="empty" src="assets/empty.jpg" alt=""><img id="ready" src="assets/ready.jpg" alt=""><video id="burn" src="assets/burn.mp4" muted playsinline preload="auto"></video><img id="powder" src="assets/powder.jpg" alt=""></div></div>
+  <canvas id="atoms" tabindex="0" role="img" aria-label="The atoms. Drag, or use the arrow keys, to turn the view."></canvas>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="flying" aria-hidden="true"></div>
+
+  <header><button id="sound" aria-pressed="true">Sound on</button></header>
+  <div id="reveal" hidden><h1></h1><p></p></div>
+
+  <section id="panel">
+    <div id="talk" aria-live="polite"><h2 id="say">Put two things in the jar</h2><p id="more">Tap a substance to pick it up.</p></div>
+    <div id="tray">
+      <button data-t="magnesium"><img src="assets/magnesium.png" alt=""><b>Magnesium</b><span>A shiny metal</span></button>
+      <button data-t="oxygen"><img src="assets/oxygen.png" alt=""><b>Oxygen</b><span>A gas in the air</span></button>
+      <button data-t="spark" id="spark"><img src="assets/spark.png" alt=""><b>Spark</b><span>A burst of heat</span><i></i></button>
+    </div>
+    <div id="time" hidden>
+      <div id="stages"></div>
+      <div class="row"><button id="play" aria-label="Pause">Pause</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Move through the reaction"></div>
+    </div>
+    <div id="acts"></div>
+    <details id="notes" hidden><summary>What is simplified here?</summary><p></p></details>
+  </section>
+</main>
+<script src="atoms.js"></script>
+<script src="flame.js"></script>
+<script src="sound.js"></script>
+<script src="view.js"></script>
+<script src="fx.js"></script>
+<script src="game.js"></script>
+</body></html>

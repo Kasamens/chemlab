@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Chemlab kitchen</title>
+<meta name="claude:search" content="A chemistry game set in a cosy kitchen at night. Open the cupboard, fridge, drawer and medicine cabinet, collect everyday ingredients, and pour any of them together in a glass bowl to see what really happens: fizz, foam, colour changes, curdled milk, instant ink. Zoom in to watch the atoms swap partners, fill in the periodic table on the fridge door, and work towards a dramatic last reaction. For complete beginners. Also: kitchen chemistry, virtual lab, mixing game, element collection.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;700;800&family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="game">
+  <div id="stage">
+    <div id="room"><div id="floor"><img id="base" src="assets/room.jpg" alt="A cosy kitchen at night, with a mixing table in the middle"></div></div>
+    <canvas id="lab" role="img" aria-label="The glass bowl on the table"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div id="air" aria-hidden="true"></div>
+    <p id="loading">Turning on the lights…</p>
+    <header><button id="notes">Notebook <b>0</b></button><button id="table">Elements <b>0</b></button><button id="sound" aria-pressed="true">Sound on</button></header>
+  </div>
+  <canvas id="atoms" tabindex="0" role="img" aria-label="The atoms. Drag, or use the arrow keys, to turn the view."></canvas>
+  <div id="scale" aria-hidden="true"><b id="much">×1</b><span id="like"></span></div>
+  <div id="who" aria-live="polite" hidden></div>
+  <div id="hint" hidden><span aria-live="polite"></span><button id="show">Show me</button></div>
+  <div id="badge" hidden></div>
+  <section id="panel">
+    <div id="talk" aria-live="polite"><h1 id="say">What does everything here do?</h1><p id="more">Look around the kitchen. Open things, and tap what you find to take it.</p></div>
+    <div id="time" hidden><div id="stages"></div><div class="row"><button id="play">Pause</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Move through the reaction"><button id="why" aria-expanded="false" aria-controls="about">How true is this?</button></div><p id="about" hidden></p></div>
+    <div id="shelf" aria-label="What you have found"></div>
+    <div id="acts"></div>
+  </section>
+  <dialog id="book"><div class="sheet"><button class="close" aria-label="Close">Close</button><div id="pages"></div></div></dialog>
+  <div id="flash" hidden><button id="leave">Back to the kitchen</button></div>
+</main>
+<script src="layout.js"></script>
+<script src="glow.js"></script>
+<script src="chem.js"></script>
+<script src="atoms.js"></script>
+<script src="sound.js"></script>
+<script src="lab.js"></script>
+<script src="zoom.js"></script>
+<script src="book.js"></script>
+<script src="game.js"></script>
+</body></html>

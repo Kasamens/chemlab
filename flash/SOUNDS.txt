@@ -1,0 +1,12 @@
+Every sound is an existing recording from OpenGameArt.org, released under CC0 (free for any use, no credit required). Trimmed and levelled only.
+metal, ring    Metal dings, StarNinjas            opengameart.org/content/4-metal-dingsrings
+gas            Steam hiss, bart                    opengameart.org/content/steam-release-sounds
+jar, knock, powder  Glass vial, wood, grain poured into a bowl, Vehicle   opengameart.org/content/fantasy-accessory-sfx-library
+whoosh         Air whoosh, pyranostudios           opengameart.org/content/air-whoosh
+crackle, snap  Tesla generator sparks, BMacZero    opengameart.org/content/electricity-sound-effects-0
+ignite         Match lighting, qubodup             opengameart.org/content/flare-ignition
+bang           Firework bang, rubberduck           opengameart.org/content/25-cc0-bang-firework-sfx
+thump          Log drum, NenadSimic                opengameart.org/content/muffled-distant-explosion
+fire           Fireplace, AntumDeluge              opengameart.org/content/fire-crackling
+fuse           Burning fuse, themightyglider       opengameart.org/content/simple-fuse-sound
+glass          Glass, rubberduck                   opengameart.org/content/100-cc0-sfx-2
